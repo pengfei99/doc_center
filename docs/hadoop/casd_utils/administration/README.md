@@ -241,3 +241,13 @@ sudo gpasswd -d pliu-ad hadoop
 > The user account `pliu-ad` must have valid kerberos ticket
 
 
+### 7.1 Gen kerberos credentials
+
+The below command allow you to login as hadoop with a valid ticket kerberos and allow you to run hdfs admin commands
+
+```shell
+sudo su -l hadoop
+kinit -kt /etc/krb5.keytab hdfs/toto.casd.fr@CASD.FR
+```
+
+
